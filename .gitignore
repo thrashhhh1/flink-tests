@@ -1,0 +1,19 @@
+# Archivos de compilación de Maven
+/target/
+
+# Logs generados por la aplicación o Flink
+*.log
+logs/
+
+# Archivos de configuración del IDE (IntelliJ)
+/.idea/
+*.iml
+*.ipr
+*.iws
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de volcado de la JVM en caso de error
+hs_err_pid*
